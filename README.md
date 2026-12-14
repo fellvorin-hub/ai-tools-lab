@@ -6,9 +6,6 @@
 
 - 🔍 **资源搜索主群**（发关键词自动搜频道/群组/视频/音乐/电影）：https://t.me/aijjsys
 - 🤖 AI 工具·免费资源：https://t.me/aijjsys1
-- 🎬 影视·影评：https://t.me/aijjsys2
-- 🎵 音乐·新歌：https://t.me/aijjsys3
-- 🛒 好物·避坑：https://t.me/aijjsys4
 - 🌐 站长自用：100% 纯净节点 站长自用 https://kitty.fo/register?invite=PMEDM203
 
 ## 🧰 工具清单（持续更新）
