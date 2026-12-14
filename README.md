@@ -15,6 +15,7 @@
 - **AIEII** — AI 工具聚合
 - **Stickman Video Director** — 火柴人视频导演，脚本到成片
 - **YuE2** — AI 音乐生成
+- **[Strata](https://github.com/Niko1221/Strata)** — 6G 显存起步在本地跑大模型，数据不出本机
 
 ### 效率软件
 - **聊记** — 聊天记录整理
