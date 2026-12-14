@@ -5,7 +5,7 @@
 ## 📬 跟老金一起挖
 
 - 🔍 **资源搜索主群**（发关键词自动搜频道/群组/视频/音乐/电影）：https://t.me/aijjsys
-- 🤖 AI 工具·免费资源：https://t.me/aijjsys1
+- 🤖 AI 工具主群（每天更新）：https://t.me/aijjsys1
 - 🌐 站长自用：100% 纯净节点 站长自用 https://kitty.fo/register?invite=PMEDM203
 
 ## 🧰 工具清单（持续更新）
