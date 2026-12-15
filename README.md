@@ -16,6 +16,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[GLM-5.2](https://huggingface.co/zai-org/GLM-5.2)** — 智谱 MIT 开源大模型，1M 上下文主打长任务编码，大仓库一次吃完不切片
 - **[网易叭哥说](https://bug.youdao.com/)** — AI 语音输入，说完自动去口头禅整理成稿，终身免费
 - **[Jev 聊天助手](https://chatjevs.com/?lang=zh)** — 分析聊天语气和意图，给三个回复候选，纠结怎么回时先让它出版本
 - **[ArXiv Hub](https://arxivhub.github.io/)** — 预印本论文一站式入口：PDF、HTML 版、源码、翻译、检索、讨论，输编号就能跳
