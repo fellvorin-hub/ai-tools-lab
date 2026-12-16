@@ -34,3 +34,4 @@
 ---
 
 *清单每天更新，详细实测在 Telegram 群里。觉得有用点个 Star ⭐*
+- **[Agy Reset](https://agyreset.com/zh)** — 盯 Antigravity 额度重置动静，今天重置没一眼看清，还能订阅提醒
