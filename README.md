@@ -10,6 +10,9 @@
 
 ## 🆕 本周新增
 
+- **[GLM-5.2](https://huggingface.co/zai-org/GLM-5.2)** — 智谱 MIT 开源大模型，1M 上下文主打长任务编码
+- **[网易叭哥说](https://bug.youdao.com/)** — AI 语音输入，说完自动去口头禅整理成稿
+- **[Jev 聊天助手](https://chatjevs.com/?lang=zh)** — 分析聊天语气和意图，给三个回复候选
 - **[ArXiv Hub](https://arxivhub.github.io/)** — 一篇 arXiv 论文的原文、翻译、AI 解读、引用数收在一个页面，不用开十个标签页
 - **[Strata](https://github.com/Niko1221/Strata)** — 6G 显存起步在本地跑大模型，数据不出本机
 
