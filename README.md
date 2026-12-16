@@ -19,6 +19,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)** — 月之暗面 2.8T 开放权重模型，1M 上下文主打长程编程与 Agent 任务
 - **[GLM-5.2](https://huggingface.co/zai-org/GLM-5.2)** — 智谱 MIT 开源大模型，1M 上下文主打长任务编码，大仓库一次吃完不切片
 - **[网易叭哥说](https://bug.youdao.com/)** — AI 语音输入，说完自动去口头禅整理成稿，终身免费
 - **[Jev 聊天助手](https://chatjevs.com/?lang=zh)** — 分析聊天语气和意图，给三个回复候选，纠结怎么回时先让它出版本
