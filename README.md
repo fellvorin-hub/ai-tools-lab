@@ -19,6 +19,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Agy Reset](https://agyreset.com/zh)** — 盯 Antigravity 额度重置动静，今天重置没一眼看清，还能订阅提醒
 - **[Tongseoi Machine（糖水机）](https://github.com/Slevin-Wong/Tongseoi-Machine)** — 开源 AI 人像提示词技能包，先出创意菜单再扩写成可直接粘贴的生图提示词
 - **[Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)** — 月之暗面 2.8T 开放权重模型，1M 上下文主打长程编程与 Agent 任务
 - **[GLM-5.2](https://huggingface.co/zai-org/GLM-5.2)** — 智谱 MIT 开源大模型，1M 上下文主打长任务编码，大仓库一次吃完不切片
@@ -34,4 +35,3 @@
 ---
 
 *清单每天更新，详细实测在 Telegram 群里。觉得有用点个 Star ⭐*
-- **[Agy Reset](https://agyreset.com/zh)** — 盯 Antigravity 额度重置动静，今天重置没一眼看清，还能订阅提醒
