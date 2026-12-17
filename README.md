@@ -42,3 +42,4 @@
 ---
 
 *清单每天更新，详细实测在 Telegram 群里。觉得有用点个 Star ⭐*
+- **[OpenRouter](https://openrouter.ai/)** — 一个 Key 统一接入 200 多个大模型，换模型不用重写接入代码，部分模型有免费额度。
