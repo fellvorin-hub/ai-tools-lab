@@ -10,6 +10,7 @@
 
 ## 🆕 本周新增
 
+- **[Typecast](https://typecast.ai/)** — 能逐句调情绪、停顿和语速的 AI 配音，台词不用念得像说明书
 - **[Doubao Murmur](https://github.com/lilong7676/doubao-murmur)** — 开源语音输入，借豆包识别在任何输入框里全局听写
 - **[Agy Reset](https://agyreset.com/zh)** — 盯 Antigravity 额度重置动静，还能订阅提醒
 - **[Tongseoi Machine（糖水机）](https://github.com/Slevin-Wong/Tongseoi-Machine)** — 开源 AI 人像提示词技能包，创意菜单扩写成可粘贴的生图提示词
@@ -23,6 +24,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Typecast](https://typecast.ai/)** — 能逐句调情绪、停顿和语速的 AI 配音，台词不用念得像说明书
 - **[Doubao Murmur](https://github.com/lilong7676/doubao-murmur)** — 开源语音输入，借豆包识别在任何输入框里全局听写
 - **[Agy Reset](https://agyreset.com/zh)** — 盯 Antigravity 额度重置动静，今天重置没一眼看清，还能订阅提醒
 - **[Tongseoi Machine（糖水机）](https://github.com/Slevin-Wong/Tongseoi-Machine)** — 开源 AI 人像提示词技能包，先出创意菜单再扩写成可直接粘贴的生图提示词
