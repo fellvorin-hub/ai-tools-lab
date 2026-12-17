@@ -10,6 +10,9 @@
 
 ## 🆕 本周新增
 
+- **[Agy Reset](https://agyreset.com/zh)** — 盯 Antigravity 额度重置动静，还能订阅提醒
+- **[Tongseoi Machine（糖水机）](https://github.com/Slevin-Wong/Tongseoi-Machine)** — 开源 AI 人像提示词技能包，创意菜单扩写成可粘贴的生图提示词
+- **[Kimi-K3.1-Pro](https://huggingface.co/moonshotai/Kimi-K3.1-Pro)** — 月之暗面 2.8T 开放权重模型，1M 上下文主打长程编程与 Agent
 - **[GLM-5.2](https://huggingface.co/zai-org/GLM-5.2)** — 智谱 MIT 开源大模型，1M 上下文主打长任务编码
 - **[网易叭哥说](https://bug.youdao.com/)** — AI 语音输入，说完自动去口头禅整理成稿
 - **[Jev 聊天助手](https://chatjevs.com/?lang=zh)** — 分析聊天语气和意图，给三个回复候选
