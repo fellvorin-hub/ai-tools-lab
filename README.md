@@ -10,6 +10,7 @@
 
 ## 🆕 本周新增
 
+- **[OpenRouter](https://openrouter.ai/)** — 一个 Key 统一接入 200 多个大模型，换模型不用重写接入代码，部分模型有免费额度。
 - **[Typecast](https://typecast.ai/)** — 能逐句调情绪、停顿和语速的 AI 配音，台词不用念得像说明书
 - **[Doubao Murmur](https://github.com/lilong7676/doubao-murmur)** — 开源语音输入，借豆包识别在任何输入框里全局听写
 - **[Agy Reset](https://agyreset.com/zh)** — 盯 Antigravity 额度重置动静，还能订阅提醒
@@ -24,6 +25,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[OpenRouter](https://openrouter.ai/)** — 一个 Key 统一接入 200 多个大模型，换模型不用重写接入代码，部分模型有免费额度。
 - **[Typecast](https://typecast.ai/)** — 能逐句调情绪、停顿和语速的 AI 配音，台词不用念得像说明书
 - **[Doubao Murmur](https://github.com/lilong7676/doubao-murmur)** — 开源语音输入，借豆包识别在任何输入框里全局听写
 - **[Agy Reset](https://agyreset.com/zh)** — 盯 Antigravity 额度重置动静，今天重置没一眼看清，还能订阅提醒
@@ -42,4 +44,3 @@
 ---
 
 *清单每天更新，详细实测在 Telegram 群里。觉得有用点个 Star ⭐*
-- **[OpenRouter](https://openrouter.ai/)** — 一个 Key 统一接入 200 多个大模型，换模型不用重写接入代码，部分模型有免费额度。
