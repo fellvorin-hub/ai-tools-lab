@@ -10,6 +10,7 @@
 
 ## 🆕 本周新增
 
+- **[Sider](https://sider.ai/extensions/side-panel)** — 浏览器 AI 侧边栏，摘要、翻译、问 PDF 一栏搞定，还能让它自己跑网页比数据
 - **[bg2x](https://bg2x.itea.dev/)** — 浏览器本地跑的 AI 图片放大，最高 4 倍，图片不上传
 - **[OpenRouter](https://openrouter.ai/)** — 一个 Key 统一接入 200 多个大模型，换模型不用重写接入代码，部分模型有免费额度。
 - **[Typecast](https://typecast.ai/)** — 能逐句调情绪、停顿和语速的 AI 配音，台词不用念得像说明书
@@ -26,6 +27,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Sider](https://sider.ai/extensions/side-panel)** — 浏览器 AI 侧边栏，摘要、翻译、问 PDF 一栏搞定，还能让它自己跑网页比数据
 - **[bg2x](https://bg2x.itea.dev/)** — 浏览器本地跑的 AI 图片放大，最高 4 倍，图片不上传
 - **[OpenRouter](https://openrouter.ai/)** — 一个 Key 统一接入 200 多个大模型，换模型不用重写接入代码，部分模型有免费额度。
 - **[Typecast](https://typecast.ai/)** — 能逐句调情绪、停顿和语速的 AI 配音，台词不用念得像说明书
