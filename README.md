@@ -10,6 +10,7 @@
 
 ## 🆕 本周新增
 
+- **[Hugging Face](https://huggingface.co/)** — 开源模型、数据集和免费在线演示的集散地，找量化版和试效果先来这儿，下载前看清许可证
 - **[Perplexity](https://www.perplexity.ai/)** — AI 搜索问答，联网查资料并标注出处，查新工具先看结论再核来源
 - **[Sider](https://sider.ai/extensions/side-panel)** — 浏览器 AI 侧边栏，摘要、翻译、问 PDF 一栏搞定，还能让它自己跑网页比数据
 - **[bg2x](https://bg2x.itea.dev/)** — 浏览器本地跑的 AI 图片放大，最高 4 倍，图片不上传
@@ -28,6 +29,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Hugging Face](https://huggingface.co/)** — 开源模型、数据集和免费在线演示的集散地，找量化版和试效果先来这儿，下载前看清许可证
 - **[Perplexity](https://www.perplexity.ai/)** — AI 搜索问答，联网查资料并标注出处，查新工具先看结论再核来源
 - **[Sider](https://sider.ai/extensions/side-panel)** — 浏览器 AI 侧边栏，摘要、翻译、问 PDF 一栏搞定，还能让它自己跑网页比数据
 - **[bg2x](https://bg2x.itea.dev/)** — 浏览器本地跑的 AI 图片放大，最高 4 倍，图片不上传
