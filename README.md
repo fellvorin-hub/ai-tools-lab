@@ -1,7 +1,6 @@
 # 老金🔥AI实验室 · AI 工具实测合集
 
 每天装一个工具，测完再说值不值。不搬运、不吹牛，踩过的坑都写出来。
-- **[MiMo-V2.6-Pro](https://aistudio.xiaomimimo.com)** — 小米全模态旗舰模型，MIT 开源权重，1M 上下文，长程编码和 Agent 试错成本低
 
 ## 📬 跟老金一起挖
 
@@ -51,3 +50,4 @@
 ---
 
 *清单每天更新，详细实测在 Telegram 群里。觉得有用点个 Star ⭐*
+- **[MiMo-V2.6-Pro](https://aistudio.xiaomimimo.com)** — 小米全模态旗舰模型，MIT 开源权重，1M 上下文，长程编码和 Agent 试错成本低
