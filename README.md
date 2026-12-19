@@ -51,3 +51,5 @@
 
 *清单每天更新，详细实测在 Telegram 群里。觉得有用点个 Star ⭐*
 - **[MiMo-V2.6-Pro](https://aistudio.xiaomimimo.com)** — 小米全模态旗舰模型，MIT 开源权重，1M 上下文，长程编码和 Agent 试错成本低
+
+- **[Remini](https://remini.ai/)** — AI 修模糊照和老照片，人脸最拿手，订阅记得关自动续费
