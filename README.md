@@ -10,6 +10,8 @@
 
 ## 🆕 本周新增
 
+- **[Remini](https://remini.ai/)** — AI 修模糊照和老照片，人脸最拿手，订阅记得关自动续费
+- **[MiMo-V2.6-Pro](https://aistudio.xiaomimimo.com)** — 小米全模态旗舰模型，MIT 开源权重，1M 上下文，长程编码和 Agent 试错成本低
 - **[Hugging Face](https://huggingface.co/)** — 开源模型、数据集和免费在线演示的集散地，找量化版和试效果先来这儿，下载前看清许可证
 - **[Perplexity](https://www.perplexity.ai/)** — AI 搜索问答，联网查资料并标注出处，查新工具先看结论再核来源
 - **[Sider](https://sider.ai/extensions/side-panel)** — 浏览器 AI 侧边栏，摘要、翻译、问 PDF 一栏搞定，还能让它自己跑网页比数据
@@ -29,6 +31,8 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Remini](https://remini.ai/)** — AI 修模糊照和老照片，人脸最拿手，订阅记得关自动续费
+- **[MiMo-V2.6-Pro](https://aistudio.xiaomimimo.com)** — 小米全模态旗舰模型，MIT 开源权重，1M 上下文，长程编码和 Agent 试错成本低
 - **[Hugging Face](https://huggingface.co/)** — 开源模型、数据集和免费在线演示的集散地，找量化版和试效果先来这儿，下载前看清许可证
 - **[Perplexity](https://www.perplexity.ai/)** — AI 搜索问答，联网查资料并标注出处，查新工具先看结论再核来源
 - **[Sider](https://sider.ai/extensions/side-panel)** — 浏览器 AI 侧边栏，摘要、翻译、问 PDF 一栏搞定，还能让它自己跑网页比数据
@@ -52,6 +56,3 @@
 ---
 
 *清单每天更新，详细实测在 Telegram 群里。觉得有用点个 Star ⭐*
-- **[MiMo-V2.6-Pro](https://aistudio.xiaomimimo.com)** — 小米全模态旗舰模型，MIT 开源权重，1M 上下文，长程编码和 Agent 试错成本低
-
-- **[Remini](https://remini.ai/)** — AI 修模糊照和老照片，人脸最拿手，订阅记得关自动续费
