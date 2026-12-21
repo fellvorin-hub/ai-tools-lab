@@ -10,6 +10,7 @@
 
 ## 🆕 本周新增
 
+- **Hy4 flash** — 腾讯高性价比大模型，1M 上下文，输入每百万 token 0.5 元，日常办公和批量调用便宜，权重开放可自部署
 - **[Ollama](https://ollama.com/)** — 一条命令在自己电脑上本地跑 Qwen、Llama 等开源大模型，断网可用，数据不出本机
 - **[OpenScience](https://github.com/synthetic-sciences/openscience/releases)** — 开源 AI 科研工作台，给目标就翻文献、写代码、跑实验，过程有记录可查
 - **[萤核智能文件夹](https://aifolder.iocn.cn/zh-CN/download)** — 本地 AI 按画面、台词和主题找文件，自动打标分类，数据不上传
@@ -34,6 +35,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **Hy4 flash** — 腾讯高性价比大模型，1M 上下文，输入每百万 token 0.5 元，日常办公和批量调用便宜，权重开放可自部署
 - **[Ollama](https://ollama.com/)** — 一条命令在自己电脑上本地跑 Qwen、Llama 等开源大模型，断网可用，数据不出本机
 - **[OpenScience](https://github.com/synthetic-sciences/openscience/releases)** — 开源 AI 科研工作台，给目标就翻文献、写代码、跑实验，过程有记录可查
 - **[萤核智能文件夹](https://aifolder.iocn.cn/zh-CN/download)** — 本地 AI 按画面、台词和主题找文件，自动打标分类，数据不上传
