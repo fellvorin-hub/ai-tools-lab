@@ -10,6 +10,7 @@
 
 ## 🆕 本周新增
 
+- **[LM Studio](https://lmstudio.ai/)** — 不敲命令也能在自己电脑上跑大模型，图形界面搜模型下载开聊，Mac 有 MLX 加速
 - **[Gemini Live](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)** — 语音聊天时能同时派多件事、后台接着跑，挂了也不停，还能看屏幕整理成文档
 - **Hy4 flash** — 腾讯高性价比大模型，1M 上下文，输入每百万 token 0.5 元，日常办公和批量调用便宜，权重开放可自部署
 - **[Ollama](https://ollama.com/)** — 一条命令在自己电脑上本地跑 Qwen、Llama 等开源大模型，断网可用，数据不出本机
@@ -36,6 +37,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[LM Studio](https://lmstudio.ai/)** — 不敲命令也能在自己电脑上跑大模型，图形界面搜模型下载开聊，Mac 有 MLX 加速
 - **[Gemini Live](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)** — 语音聊天时能同时派多件事、后台接着跑，挂了也不停，还能看屏幕整理成文档
 - **Hy4 flash** — 腾讯高性价比大模型，1M 上下文，输入每百万 token 0.5 元，日常办公和批量调用便宜，权重开放可自部署
 - **[Ollama](https://ollama.com/)** — 一条命令在自己电脑上本地跑 Qwen、Llama 等开源大模型，断网可用，数据不出本机
