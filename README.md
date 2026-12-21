@@ -11,6 +11,7 @@
 ## 🆕 本周新增
 
 - **[Ollama](https://ollama.com/)** — 一条命令在自己电脑上本地跑 Qwen、Llama 等开源大模型，断网可用，数据不出本机
+- **[OpenScience](https://github.com/synthetic-sciences/openscience/releases)** — 开源 AI 科研工作台，给目标就翻文献、写代码、跑实验，过程有记录可查
 - **[萤核智能文件夹](https://aifolder.iocn.cn/zh-CN/download)** — 本地 AI 按画面、台词和主题找文件，自动打标分类，数据不上传
 - **[Remini](https://remini.ai/)** — AI 修模糊照和老照片，人脸最拿手，订阅记得关自动续费
 - **[MiMo-V2.6-Pro](https://aistudio.xiaomimimo.com)** — 小米全模态旗舰模型，MIT 开源权重，1M 上下文，长程编码和 Agent 试错成本低
