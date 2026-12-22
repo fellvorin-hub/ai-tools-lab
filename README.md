@@ -9,6 +9,7 @@
 - 🌐 站长自用：100% 纯净节点 站长自用 https://kitty.fo/register?invite=PMEDM203
 
 ## 🆕 本周新增
+- **[AI Agent Skills](https://aiagentskills.net/zh)** — 1.5万多个 Agent Skills 目录，按分类找、一行命令装，装前可回链 GitHub 查源码和权限
 
 - **[MiMo-V2.6-Flash](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL)** — 小米全模态效率款模型，MIT 开源、1M 上下文，输入每百万 token 1 元，批量活便宜，本地跑要多卡服务器
 - **[LM Studio](https://lmstudio.ai/)** — 不敲命令也能在自己电脑上跑大模型，图形界面搜模型下载开聊，Mac 有 MLX 加速
@@ -38,6 +39,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[AI Agent Skills](https://aiagentskills.net/zh)** — 1.5万多个 Agent Skills 目录，按分类找、一行命令装，装前可回链 GitHub 查源码和权限
 - **[MiMo-V2.6-Flash](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL)** — 小米全模态效率款模型，MIT 开源、1M 上下文，输入每百万 token 1 元，批量活便宜，本地跑要多卡服务器
 - **[LM Studio](https://lmstudio.ai/)** — 不敲命令也能在自己电脑上跑大模型，图形界面搜模型下载开聊，Mac 有 MLX 加速
 - **[Gemini Live](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/)** — 语音聊天时能同时派多件事、后台接着跑，挂了也不停，还能看屏幕整理成文档
