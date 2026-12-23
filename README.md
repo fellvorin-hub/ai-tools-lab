@@ -9,6 +9,7 @@
 - 🌐 站长自用：100% 纯净节点 站长自用 https://kitty.fo/register?invite=PMEDM203
 
 ## 🆕 本周新增
+- **[Jan](https://jan.ai/)** — 免费开源的本地桌面 AI，先按内存选模型档位再下载开聊，断网可用、资料不出本机
 - **[Context7](https://context7.com/)** — 给编程 Agent 查对应版本的最新库文档和示例，少编旧版 API；有 CLI+Skills 与 MCP 两种装法，文档为社区贡献、关键处回原文档核
 - **[AI Agent Skills](https://aiagentskills.net/zh)** — 1.5万多个 Agent Skills 目录，按分类找、一行命令装，装前可回链 GitHub 查源码和权限
 
@@ -40,6 +41,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Jan](https://jan.ai/)** — 免费开源的本地桌面 AI，先按内存选模型档位再下载开聊，断网可用、资料不出本机
 - **[Context7](https://context7.com/)** — 给编程 Agent 查对应版本的最新库文档和示例，少编旧版 API；有 CLI+Skills 与 MCP 两种装法，文档为社区贡献、关键处回原文档核
 - **[AI Agent Skills](https://aiagentskills.net/zh)** — 1.5万多个 Agent Skills 目录，按分类找、一行命令装，装前可回链 GitHub 查源码和权限
 - **[MiMo-V2.6-Flash](https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-RL)** — 小米全模态效率款模型，MIT 开源、1M 上下文，输入每百万 token 1 元，批量活便宜，本地跑要多卡服务器
