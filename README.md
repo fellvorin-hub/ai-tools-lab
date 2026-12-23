@@ -9,6 +9,7 @@
 - 🌐 站长自用：100% 纯净节点 站长自用 https://kitty.fo/register?invite=PMEDM203
 
 ## 🆕 本周新增
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)** — 开源桌面应用，下载开源模型在自己电脑上离线聊，不用 API 和显卡，先按内存选档再跑第一个模型
 - **[Jan](https://jan.ai/)** — 免费开源的本地桌面 AI，先按内存选模型档位再下载开聊，断网可用、资料不出本机
 - **[Context7](https://context7.com/)** — 给编程 Agent 查对应版本的最新库文档和示例，少编旧版 API；有 CLI+Skills 与 MCP 两种装法，文档为社区贡献、关键处回原文档核
 - **[AI Agent Skills](https://aiagentskills.net/zh)** — 1.5万多个 Agent Skills 目录，按分类找、一行命令装，装前可回链 GitHub 查源码和权限
@@ -41,6 +42,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[GPT4All](https://github.com/nomic-ai/gpt4all)** — 开源桌面应用，下载开源模型在自己电脑上离线聊，不用 API 和显卡，先按内存选档再跑第一个模型
 - **[Jan](https://jan.ai/)** — 免费开源的本地桌面 AI，先按内存选模型档位再下载开聊，断网可用、资料不出本机
 - **[Context7](https://context7.com/)** — 给编程 Agent 查对应版本的最新库文档和示例，少编旧版 API；有 CLI+Skills 与 MCP 两种装法，文档为社区贡献、关键处回原文档核
 - **[AI Agent Skills](https://aiagentskills.net/zh)** — 1.5万多个 Agent Skills 目录，按分类找、一行命令装，装前可回链 GitHub 查源码和权限
