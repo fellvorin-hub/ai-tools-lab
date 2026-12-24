@@ -9,6 +9,7 @@
 - 🌐 站长自用：100% 纯净节点 站长自用 https://kitty.fo/register?invite=PMEDM203
 
 ## 🆕 本周新增
+- **[Pixlr Background Remover](https://pixlr.com/remove-background/)** — 免费 AI 去背，上传原图导出透明/黑/白底，支持批量打包 zip；换背景先抠主体、查头发手指边缘，导出尺寸先试一张
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** — 开源桌面 AI，把自己的文档喂给本地模型提问验收，答得准、速度能接受才算跑通，卡了就降一档
 - **[GPT4All](https://github.com/nomic-ai/gpt4all)** — 开源桌面应用，下载开源模型在自己电脑上离线聊，不用 API 和显卡，先按内存选档再跑第一个模型
 - **[Jan](https://jan.ai/)** — 免费开源的本地桌面 AI，先按内存选模型档位再下载开聊，断网可用、资料不出本机
@@ -43,6 +44,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Pixlr Background Remover](https://pixlr.com/remove-background/)** — 免费 AI 去背，上传原图导出透明/黑/白底，支持批量打包 zip；换背景先抠主体、查头发手指边缘，导出尺寸先试一张
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** — 开源桌面 AI，把自己的文档喂给本地模型提问验收，答得准、速度能接受才算跑通，卡了就降一档
 - **[GPT4All](https://github.com/nomic-ai/gpt4all)** — 开源桌面应用，下载开源模型在自己电脑上离线聊，不用 API 和显卡，先按内存选档再跑第一个模型
 - **[Jan](https://jan.ai/)** — 免费开源的本地桌面 AI，先按内存选模型档位再下载开聊，断网可用、资料不出本机
