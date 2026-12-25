@@ -9,6 +9,7 @@
 - 🌐 站长自用：100% 纯净节点 站长自用 https://kitty.fo/register?invite=PMEDM203
 
 ## 🆕 本周新增
+- **[Clipchamp](https://clipchamp.com/)** — Windows 自带剪辑器的文字转语音，稿子逐句生成逐句听、哪句不对只重做哪句；据官方说明配音免费，单段最长约10分钟，免费导出1080p无水印
 - **[Suno](https://suno.com/)** — 输入一句歌词加风格词先生成试听，咬字断句对了再逐句扩；免费版每天 50 credits，免费版做的歌只能非商用、下载受限
 - **[Lovart](https://www.lovart.ai)** — AI 设计画布，合成图导出前用 Touch Edit 点哪改哪，只修毛边和光影不对的局部；免费版少量每日 credits，商用授权在付费版
 - **[Fotor](https://www.fotor.com/ai-photo-editor/)** — 在线去背换背景做商品图，先选和原图光线方向一致的纯色/场景背景再合成；去背核心功能免费，AI 生成新场景背景可能要 Pro 或 credits
@@ -47,6 +48,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Clipchamp](https://clipchamp.com/)** — Windows 自带剪辑器的文字转语音，稿子逐句生成逐句听、哪句不对只重做哪句；据官方说明配音免费，单段最长约10分钟，免费导出1080p无水印
 - **[Suno](https://suno.com/)** — 输入一句歌词加风格词先生成试听，咬字断句对了再逐句扩；免费版每天 50 credits，免费版做的歌只能非商用、下载受限
 - **[Lovart](https://www.lovart.ai)** — AI 设计画布，合成图导出前用 Touch Edit 点哪改哪，只修毛边和光影不对的局部；免费版少量每日 credits，商用授权在付费版
 - **[Pixlr Background Remover](https://pixlr.com/remove-background/)** — 免费 AI 去背，上传原图导出透明/黑/白底，支持批量打包 zip；换背景先抠主体、查头发手指边缘，导出尺寸先试一张
