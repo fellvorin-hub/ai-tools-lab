@@ -9,6 +9,7 @@
 - 🌐 站长自用：100% 纯净节点 站长自用 https://kitty.fo/register?invite=PMEDM203
 
 ## 🆕 本周新增
+- **[Vrew](https://vrew.voyagerx.com/)** — AI 配音/口播导出前验收：导入成片自动转逐句字幕，定位听不清和断句怪的那句单独剪；据公开方案信息免费版每月200 credits、导出带水印
 - **[Clipchamp](https://clipchamp.com/)** — Windows 自带剪辑器的文字转语音，稿子逐句生成逐句听、哪句不对只重做哪句；据官方说明配音免费，单段最长约10分钟，免费导出1080p无水印
 - **[Suno](https://suno.com/)** — 输入一句歌词加风格词先生成试听，咬字断句对了再逐句扩；免费版每天 50 credits，免费版做的歌只能非商用、下载受限
 - **[Lovart](https://www.lovart.ai)** — AI 设计画布，合成图导出前用 Touch Edit 点哪改哪，只修毛边和光影不对的局部；免费版少量每日 credits，商用授权在付费版
@@ -48,6 +49,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Vrew](https://vrew.voyagerx.com/)** — AI 配音/口播导出前验收：导入成片自动转逐句字幕，定位听不清和断句怪的那句单独剪；据公开方案信息免费版每月200 credits、导出带水印
 - **[Clipchamp](https://clipchamp.com/)** — Windows 自带剪辑器的文字转语音，稿子逐句生成逐句听、哪句不对只重做哪句；据官方说明配音免费，单段最长约10分钟，免费导出1080p无水印
 - **[Suno](https://suno.com/)** — 输入一句歌词加风格词先生成试听，咬字断句对了再逐句扩；免费版每天 50 credits，免费版做的歌只能非商用、下载受限
 - **[Lovart](https://www.lovart.ai)** — AI 设计画布，合成图导出前用 Touch Edit 点哪改哪，只修毛边和光影不对的局部；免费版少量每日 credits，商用授权在付费版
