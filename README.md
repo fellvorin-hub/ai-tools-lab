@@ -47,6 +47,7 @@
 
 ### AI 工具
 - **[Lovart](https://www.lovart.ai)** — AI 设计画布，合成图导出前用 Touch Edit 点哪改哪，只修毛边和光影不对的局部；免费版少量每日 credits，商用授权在付费版
+- **[Fotor](https://www.fotor.com/ai-photo-editor/)** — 在线去背换背景做商品图，先选和原图光线方向一致的纯色/场景背景再合成；去背核心功能免费，AI 生成新场景背景可能要 Pro 或 credits
 - **[Pixlr Background Remover](https://pixlr.com/remove-background/)** — 免费 AI 去背，上传原图导出透明/黑/白底，支持批量打包 zip；换背景先抠主体、查头发手指边缘，导出尺寸先试一张
 - **[Fotor](https://www.fotor.com/ai-photo-editor/)** — 在线去背换背景做商品图，先选和原图光线方向一致的纯色/场景背景再合成；去背核心功能免费，AI 生成新场景背景可能要 Pro 或 credits
 - **[AnythingLLM](https://github.com/Mintplex-Labs/anything-llm)** — 开源桌面 AI，把自己的文档喂给本地模型提问验收，答得准、速度能接受才算跑通，卡了就降一档
