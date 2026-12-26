@@ -9,6 +9,7 @@
 - 🌐 站长自用：100% 纯净节点 站长自用 https://kitty.fo/register?invite=PMEDM203
 
 ## 🆕 本周新增
+- **[Microsoft Bing AI Search Choice](https://chromewebstore.google.com/detail/microsoft-bing-ai-search/mcaabonmnmphidjfohjkdobemneigopa)** — AI 查资料防幻觉步骤3：关掉 Bing 的 AI 摘要只看原始结果，关键数字换独立来源复核；也可查询末尾加 -ai 免安装，扩展会改默认搜索引擎
 - **[Liner](https://liner.com/)** — AI 查资料防幻觉步骤2：带逐行引用的 AI 搜索，关键结论一键点回原文对标题、年份、数字；据教程整理为免费加订阅制，额度以官网为准
 - **[NotebookLM](https://notebooklm.google.com/)** — AI 查资料防幻觉步骤1：先把可信 PDF/网页喂进去再提问，回答带引用可点回原文；据官方帮助页整理，免费版每本最多 50 个来源、100 个笔记本
 - **[Vrew](https://vrew.voyagerx.com/)** — AI 配音/口播导出前验收：导入成片自动转逐句字幕，定位听不清和断句怪的那句单独剪；据公开方案信息免费版每月200 credits、导出带水印
@@ -51,6 +52,7 @@
 ## 🧰 工具清单（持续更新）
 
 ### AI 工具
+- **[Microsoft Bing AI Search Choice](https://chromewebstore.google.com/detail/microsoft-bing-ai-search/mcaabonmnmphidjfohjkdobemneigopa)** — AI 查资料防幻觉步骤3：关掉 Bing 的 AI 摘要只看原始结果，关键数字换独立来源复核；也可查询末尾加 -ai 免安装，扩展会改默认搜索引擎
 - **[Liner](https://liner.com/)** — AI 查资料防幻觉步骤2：带逐行引用的 AI 搜索，关键结论一键点回原文对标题、年份、数字；据教程整理为免费加订阅制，额度以官网为准
 - **[NotebookLM](https://notebooklm.google.com/)** — AI 查资料防幻觉步骤1：先把可信 PDF/网页喂进去再提问，回答带引用可点回原文；据官方帮助页整理，免费版每本最多 50 个来源、100 个笔记本
 - **[Vrew](https://vrew.voyagerx.com/)** — AI 配音/口播导出前验收：导入成片自动转逐句字幕，定位听不清和断句怪的那句单独剪；据公开方案信息免费版每月200 credits、导出带水印
