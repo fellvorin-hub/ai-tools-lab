@@ -97,6 +97,7 @@
 - **YuE2** — AI 音乐生成
 
 - **[LiteLLM](https://github.com/BerriAI/litellm)** — 开源模型接口转发层，一套写法调 100 多家大模型，免费 API 报 429 自动重试、切备用家，不断线
+- **[Langfuse](https://github.com/langfuse/langfuse)** — 开源大模型调用记录台，按模型和任务查 token 用量与重试，免费额度烧在哪一目了然；据官方云端免费层每月5万次记录、不用绑卡，自托管开源版免费
 
 ---
 
