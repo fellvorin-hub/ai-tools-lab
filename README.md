@@ -96,6 +96,8 @@
 - **Stickman Video Director** — 火柴人视频导演，脚本到成片
 - **YuE2** — AI 音乐生成
 
+- **[LiteLLM](https://github.com/BerriAI/litellm)** — 开源模型接口转发层，一套写法调 100 多家大模型，免费 API 报 429 自动重试、切备用家，不断线
+
 ---
 
 *清单每天更新，详细实测在 Telegram 群里。觉得有用点个 Star ⭐*
